@@ -106,7 +106,7 @@ with col_avatar:
     state = st.session_state.avatar_state
     img_file = ASSETS.get(state)
     if img_file and img_file.exists():
-        st.image(str(img_file), caption=f"State: {state.upper()}", use_container_width=True)
+        st.image(str(img_file), caption=f"State: {state.upper()}", use_container_width=False)
     else:
         st.info(f"Visual State: **{state.upper()}**\n\nUpload `assets/{state}.png` to show your character.")
 
